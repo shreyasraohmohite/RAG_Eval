@@ -17,3 +17,4 @@ langsmith
 arize-phoenix
 phoenix-ai
 matplotlib
+langchain-text-splitters
